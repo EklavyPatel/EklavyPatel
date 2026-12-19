@@ -1,0 +1,701 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Explore Eklavy Patel's projects and learning through an interactive neural map.">
+<title>Eklavy Patel | Neural Brain</title>
+<style>html{color-scheme:dark;background:#070b13;}body{margin:0;padding:clamp(8px,3vw,32px) 0;box-sizing:border-box;}main{width:min(1040px,calc(100% - 24px));margin:0 auto;}@media(max-width:480px){main{width:calc(100% - 12px);}}</style>
+</head>
+<body><main>
+<style>
+  #eklavy-neural-preview { --nb-bg: #070b13; --nb-surface: #0c131f; --nb-border: #263343; --nb-ink: #e7eef7; --nb-muted: #9aafc2; --nb-teal: #74eed6; --nb-purple: #b4a3ff; font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; color: var(--nb-ink); background: transparent; width: 100%; color-scheme: dark; }
+  #eklavy-neural-preview * { box-sizing: border-box; }
+  #eklavy-neural-preview button, #eklavy-neural-preview a { font: inherit; -webkit-tap-highlight-color: transparent; }
+  #eklavy-neural-preview .nb-window { overflow: hidden; border: 1px solid var(--nb-border); border-radius: 19px; background: var(--nb-bg); }
+  #eklavy-neural-preview .nb-header { display: flex; align-items: center; gap: 15px; padding: 22px 26px 20px; border-bottom: 1px solid #1b2736; }
+  #eklavy-neural-preview .nb-monogram { flex: 0 0 42px; height: 44px; display: grid; place-items: center; color: var(--nb-teal); background: #112623; border: 1px solid #35564f; border-radius: 12px; font-weight: 500; font-size: 23px; font-family: ui-monospace, monospace; }
+  #eklavy-neural-preview .nb-eyebrow { font: 500 11px/1.5 ui-monospace, SFMono-Regular, Consolas, monospace; letter-spacing: .13em; color: var(--nb-muted); text-transform: uppercase; }
+  #eklavy-neural-preview h2 { margin: 3px 0 0; font-size: 23px; line-height: 1.2; font-weight: 500; letter-spacing: -.025em; color: var(--nb-ink); }
+  #eklavy-neural-preview .nb-subhead { margin-left: auto; padding-right: 0; max-width: 270px; font-size: 12px; line-height: 1.6; color: var(--nb-muted); text-align: right; }
+  #eklavy-neural-preview .nb-explorer { display: grid; grid-template-columns: minmax(0,1fr) 250px; }
+  #eklavy-neural-preview .nb-viewport { position: relative; min-width: 0; height: 435px; isolation: isolate; background: radial-gradient(ellipse at 36% 45%, #10332c55, transparent 60%), radial-gradient(ellipse at 72% 45%, #28184655, transparent 60%), var(--nb-bg); }
+  #eklavy-neural-preview .nb-canvas { display: block; width: 100%; height: 100%; cursor: grab; touch-action: pan-y; }
+  #eklavy-neural-preview .nb-canvas:active { cursor: grabbing; }
+  #eklavy-neural-preview .nb-viewport-tag { position: absolute; top: 18px; left: 22px; pointer-events: none; font: 400 11px/1.5 ui-monospace, SFMono-Regular, Consolas, monospace; letter-spacing: .08em; color: #92aaa9; }
+  #eklavy-neural-preview .nb-viewport-tag em { display: block; font-style: normal; color: #708299; margin-top: 3px; letter-spacing: 0; }
+  #eklavy-neural-preview .nb-gesture { position: absolute; bottom: 16px; left: 0; right: 0; display: flex; align-items: center; justify-content: center; gap: 9px; pointer-events: none; color: #9aafc2; font: 400 11px/1.5 ui-monospace, SFMono-Regular, Consolas, monospace; }
+  #eklavy-neural-preview .nb-gesture span + span:before { content: "·"; margin-right: 9px; color: #587184; }
+  #eklavy-neural-preview .nb-inspector { min-width: 0; display: flex; flex-direction: column; padding: 26px 23px 22px; background: #0d1420; border-left: 1px solid #1b2736; }
+  #eklavy-neural-preview .nb-node-label { display: flex; align-items: center; gap: 8px; font: 400 11px/1.5 ui-monospace, SFMono-Regular, Consolas, monospace; color: var(--nb-muted); letter-spacing: .06em; text-transform: uppercase; }
+  #eklavy-neural-preview .nb-node-dot { width: 7px; height: 7px; border-radius: 50%; background: var(--nb-teal); }
+  #eklavy-neural-preview .nb-project-mark { display: grid; place-items: center; width: 48px; height: 48px; margin: 28px 0 19px; border-radius: 14px; background: #12302d; color: var(--nb-teal); font-size: 21px; font-family: ui-monospace, monospace; font-weight: 500; }
+  #eklavy-neural-preview h3 { margin: 0; color: var(--nb-ink); font-size: 22px; line-height: 1.25; letter-spacing: -.025em; font-weight: 500; overflow-wrap: anywhere; }
+  #eklavy-neural-preview .nb-category { color: var(--nb-teal); font-size: 12px; line-height: 1.5; margin: 7px 0 13px; }
+  #eklavy-neural-preview .nb-description { color: #b0bed0; font-size: 14px; line-height: 1.65; margin: 0; }
+  #eklavy-neural-preview .nb-tags { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 18px; }
+  #eklavy-neural-preview .nb-tag { border: 1px solid #2a3747; border-radius: 5px; padding: 4px 7px; font: 400 11px/1.4 ui-monospace, SFMono-Regular, Consolas, monospace; color: #b7c7d7; }
+  #eklavy-neural-preview .nb-project-link { margin-top: auto; padding-top: 24px; color: var(--nb-ink); text-underline-offset: 5px; text-decoration-color: #5b7a80; font-size: 13px; line-height: 1.6; width: fit-content; }
+  #eklavy-neural-preview .nb-project-link:hover { color: var(--nb-teal); }
+  #eklavy-neural-preview .nb-bottom { padding: 18px 22px 16px; border-top: 1px solid #1b2736; background: #0a101a; }
+  #eklavy-neural-preview .nb-select-label { font: 400 11px/1.5 ui-monospace, SFMono-Regular, Consolas, monospace; color: #9aafc2; letter-spacing: .06em; text-transform: uppercase; margin-bottom: 10px; }
+  #eklavy-neural-preview .nb-node-list { display: flex; flex-wrap: wrap; gap: 7px; }
+  #eklavy-neural-preview .nb-node-button { display: inline-flex; align-items: center; gap: 7px; min-height: 37px; padding: 8px 11px; background: #101a27; border: 1px solid #293649; border-radius: 8px; color: #b8c9da; font-size: 12px; line-height: 1.35; transition: background .18s ease, border-color .18s ease, color .18s ease; }
+  #eklavy-neural-preview .nb-node-button:hover { border-color: #566d83; color: #ecf4fb; }
+  #eklavy-neural-preview .nb-node-button[aria-pressed="true"] { background: #15362f; border-color: #69b7a5; color: #c8fff1; }
+  #eklavy-neural-preview .nb-node-swatch { width: 6px; height: 6px; border-radius: 50%; background: #6d879a; }
+  #eklavy-neural-preview .nb-node-button[aria-pressed="true"] .nb-node-swatch { background: var(--nb-teal); }
+  #eklavy-neural-preview .nb-toolbar { display: flex; gap: 8px; align-items: center; justify-content: space-between; flex-wrap: wrap; margin-top: 17px; }
+  #eklavy-neural-preview .nb-action-group { display: flex; flex-wrap: wrap; gap: 7px; }
+  #eklavy-neural-preview .nb-action { display: inline-flex; align-items: center; justify-content: center; gap: 7px; min-height: 35px; padding: 8px 10px; border-radius: 7px; border: 1px solid #2e3e50; color: #d0e0eb; background: #0d1825; font-size: 12px; line-height: 1.35; }
+  #eklavy-neural-preview .nb-action:hover { background: #172838; border-color: #577085; }
+  #eklavy-neural-preview .nb-pulse { color: #c7fff3; border-color: #386f63; background: #123029; }
+  #eklavy-neural-preview .nb-pulse:hover { background: #1b443a; border-color: #73bba9; }
+  #eklavy-neural-preview .nb-session { color: #93a9bd; font: 400 11px/1.5 ui-monospace, SFMono-Regular, Consolas, monospace; }
+  #eklavy-neural-preview .nb-session strong { font-weight: 400; color: #a5c5c5; }
+  #eklavy-neural-preview .nb-sr { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0; }
+  @media (max-width: 640px) {
+    #eklavy-neural-preview .nb-header { padding: 17px 17px 16px; gap: 11px; }
+    #eklavy-neural-preview .nb-monogram { flex-basis: 37px; height: 39px; font-size: 20px; }
+    #eklavy-neural-preview h2 { font-size: 20px; }
+    #eklavy-neural-preview .nb-eyebrow { font-size: 11px; letter-spacing: .09em; }
+    #eklavy-neural-preview .nb-subhead { display: none; }
+    #eklavy-neural-preview .nb-explorer { grid-template-columns: minmax(0,1fr); }
+    #eklavy-neural-preview .nb-viewport { height: 350px; }
+    #eklavy-neural-preview .nb-viewport-tag { left: 17px; top: 14px; }
+    #eklavy-neural-preview .nb-inspector { position: relative; padding: 18px 20px 19px; border-left: 0; border-top: 1px solid #1b2736; min-height: 185px; }
+    #eklavy-neural-preview .nb-node-label { margin-bottom: 10px; }
+    #eklavy-neural-preview .nb-project-mark { position: absolute; right: 20px; top: 17px; width: 35px; height: 35px; margin: 0; font-size: 16px; border-radius: 10px; }
+    #eklavy-neural-preview h3 { font-size: 21px; padding-right: 42px; }
+    #eklavy-neural-preview .nb-category { margin: 4px 0 8px; }
+    #eklavy-neural-preview .nb-description { font-size: 13px; line-height: 1.6; }
+    #eklavy-neural-preview .nb-tags { margin-top: 11px; }
+    #eklavy-neural-preview .nb-project-link { padding-top: 13px; font-size: 12px; }
+    #eklavy-neural-preview .nb-bottom { padding: 16px 16px 14px; }
+    #eklavy-neural-preview .nb-node-list { gap: 6px; }
+    #eklavy-neural-preview .nb-node-button { min-height: 40px; padding: 8px 9px; }
+    #eklavy-neural-preview .nb-toolbar { gap: 12px; }
+    #eklavy-neural-preview .nb-session { font-size: 11px; }
+  }
+  @media (pointer: coarse) {
+    #eklavy-neural-preview .nb-node-button, #eklavy-neural-preview .nb-action { min-height: 44px; }
+  }
+  @media (max-width: 355px) {
+    #eklavy-neural-preview .nb-viewport { height: 315px; }
+    #eklavy-neural-preview .nb-action { padding: 8px; font-size: 11px; }
+    #eklavy-neural-preview .nb-gesture { font-size: 11px; gap: 6px; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    #eklavy-neural-preview *, #eklavy-neural-preview *::before, #eklavy-neural-preview *::after { transition: none !important; }
+  }
+
+  #eklavy-neural-preview .nb-stats { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:14px; padding:18px 22px; border-top:1px solid #263343; background:#0d1420; }
+  #eklavy-neural-preview .nb-stat { min-width:0; display:flex; flex-direction:column; gap:5px; }
+  #eklavy-neural-preview .nb-stat-value { font:500 24px/1 monospace;color:#e7eef7; }
+  #eklavy-neural-preview .nb-stat-name { font-size:12px;color:#9aafc2; }
+  #eklavy-neural-preview .nb-stats-meta { grid-column:1/-1; display:flex; align-items:center; justify-content:space-between; gap:12px; flex-wrap:wrap; }
+  #eklavy-neural-preview .nb-stats-status { color:#9aafc2;font-size:12px;line-height:1.4; }
+  #eklavy-neural-preview .nb-refresh { cursor:pointer; }
+  #eklavy-neural-preview .nb-refresh:disabled { opacity:.55; cursor:wait; }
+  #eklavy-neural-preview a:focus-visible,#eklavy-neural-preview button:focus-visible { outline:2px solid #74eed6;outline-offset:3px; }
+  @media(max-width:640px){#eklavy-neural-preview .nb-stats{padding:16px;gap:12px;}#eklavy-neural-preview .nb-stat-value{font-size:22px;}}
+</style>
+<div id="eklavy-neural-preview">
+  <section class="nb-window" aria-label="Eklavy Patel interactive neural profile">
+    <header class="nb-header">
+      <div class="nb-monogram" aria-hidden="true">E</div>
+      <div>
+        <div class="nb-eyebrow">Eklavy.OS / neural explorer</div>
+        <h2>Eklavy Patel</h2>
+      </div>
+      <div class="nb-subhead">Data Science &amp; AI<br>Learning by building.</div>
+    </header>
+    <div class="nb-explorer">
+      <div class="nb-viewport">
+        <canvas class="nb-canvas" role="img" aria-label="Rotatable neural brain with six selectable regions for Eklavy's projects and learning. The buttons below offer the same selections.">Explore FloatChat, LabTalk, GPHEM, CineMaTiCs, Learning and About using the buttons below.</canvas>
+        <div class="nb-viewport-tag">NEURAL MAP<em>projects · skills · curiosity</em></div>
+        <div class="nb-gesture"><span>Drag to rotate</span><span>Tap a node to explore</span></div>
+      </div>
+      <section class="nb-inspector" aria-label="Selected region" aria-live="polite" aria-atomic="true">
+        <div class="nb-node-label"><span class="nb-node-dot" aria-hidden="true"></span><span class="nb-region-name">Ocean research</span></div>
+        <div class="nb-project-mark" aria-hidden="true">~</div>
+        <h3 class="nb-project-title">FloatChat</h3>
+        <p class="nb-category">Ocean data × AI</p>
+        <p class="nb-description">Explore ocean data through natural language, visualizations and research workflows.</p>
+        <div class="nb-tags"><span class="nb-tag">Ocean science</span><span class="nb-tag">AI exploration</span></div>
+        <a class="nb-project-link cursor-interaction" href="https://github.com/EklavyPatel/floatchat" target="_blank" rel="noopener noreferrer">Explore the repository</a>
+      </section>
+    </div>
+    <footer class="nb-bottom">
+      <div class="nb-select-label">Explore a region</div>
+      <div class="nb-node-list" role="group" aria-label="Profile regions">
+        <button type="button" class="nb-node-button cursor-interaction" data-region="floatchat" aria-pressed="true"><span class="nb-node-swatch" aria-hidden="true"></span>FloatChat</button>
+        <button type="button" class="nb-node-button cursor-interaction" data-region="labtalk" aria-pressed="false"><span class="nb-node-swatch" aria-hidden="true"></span>LabTalk</button>
+        <button type="button" class="nb-node-button cursor-interaction" data-region="gphem" aria-pressed="false"><span class="nb-node-swatch" aria-hidden="true"></span>GPHEM</button>
+        <button type="button" class="nb-node-button cursor-interaction" data-region="cinematics" aria-pressed="false"><span class="nb-node-swatch" aria-hidden="true"></span>CineMaTiCs</button>
+        <button type="button" class="nb-node-button cursor-interaction" data-region="learning" aria-pressed="false"><span class="nb-node-swatch" aria-hidden="true"></span>Learning</button>
+        <button type="button" class="nb-node-button cursor-interaction" data-region="about" aria-pressed="false"><span class="nb-node-swatch" aria-hidden="true"></span>About me</button>
+      </div>
+      <div class="nb-toolbar">
+        <div class="nb-action-group">
+          <button type="button" class="nb-action nb-pulse cursor-interaction" data-action="pulse">Send pulse</button>
+          <button type="button" class="nb-action cursor-interaction" data-action="motion" aria-pressed="false">Pause motion</button>
+          <button type="button" class="nb-action cursor-interaction" data-action="reset">Reset view</button>
+        </div>
+        <div class="nb-session"><strong>Curiosity connects everything.</strong></div>
+      </div>
+      <div class="nb-sr nb-announcement" aria-live="polite"></div>
+    </footer>
+    <section class="nb-stats" aria-label="Public GitHub statistics">
+      <div class="nb-stat"><span class="nb-stat-value" data-stat="repos">15</span><span class="nb-stat-name">Public repositories</span></div>
+      <div class="nb-stat"><span class="nb-stat-value" data-stat="followers">—</span><span class="nb-stat-name">Followers</span></div>
+      <div class="nb-stat"><span class="nb-stat-value" data-stat="stars">—</span><span class="nb-stat-name">Public repo stars</span></div>
+      <div class="nb-stats-meta">
+        <span class="nb-stats-status" role="status">Verified snapshot: 19 Dec 2026 · online figures pending.</span>
+        <button type="button" class="nb-action nb-refresh">Refresh GitHub stats</button>
+      </div>
+    </section>
+  </section>
+</div>
+<!-- BRAIN_ENGINE_START -->
+<script>
+(function () {
+  'use strict';
+
+  // A dependency-free, stylized neural brain. Geometry is illustrative, not anatomical data.
+  window.NeuralBrainView = function NeuralBrainView(canvas, options) {
+    options = options || {};
+    var ctx = canvas.getContext('2d');
+    if (!ctx) throw new Error('Canvas 2D is unavailable.');
+
+    var defaults = { left: '#70ede6', right: '#ad8eff', active: '#e1ffff', text: '#e0edf5', grid: '#203642' };
+    var palette = Object.assign({}, defaults, options.colors || {});
+    var labels = { floatchat: 'FloatChat', labtalk: 'LabTalk', gphem: 'GPHEM', cinematics: 'CineMaTiCs', learning: 'Learning', about: 'Eklavy Patel' };
+    var nodes = [], edges = [], folds = [], projected = [], targets = [], projectedTargets = [];
+    var width = 600, height = 420, dpr = 1, destroyed = false, raf = 0;
+    var yaw = -0.13, pitch = 0.12, wantedYaw = yaw, wantedPitch = pitch;
+    var selected = 'floatchat', hovered = null, drag = null;
+    var running = !options.reducedMotion, reduced = !!options.reducedMotion;
+    var visible = !document.hidden, intersecting = true;
+    var lastFrame = 0, animationTime = 0, pulseStarted = -10000, pulseOrigin = null;
+    var pulseDuration = 1900, motionUntil = 0;
+    var tau = Math.PI * 2;
+
+    function rgb(hex) {
+      var s = String(hex).replace('#', '');
+      if (s.length === 3) s = s.split('').map(function (x) { return x + x; }).join('');
+      if (!/^[0-9a-fA-F]{6}$/.test(s)) return [112, 237, 230];
+      return [parseInt(s.slice(0, 2), 16), parseInt(s.slice(2, 4), 16), parseInt(s.slice(4, 6), 16)];
+    }
+    var leftRGB = rgb(palette.left), rightRGB = rgb(palette.right), activeRGB = rgb(palette.active);
+    function rgba(c, a) { return 'rgba(' + c[0] + ',' + c[1] + ',' + c[2] + ',' + a.toFixed(3) + ')'; }
+    function clamp(x, a, b) { return Math.max(a, Math.min(b, x)); }
+
+    // Two medial half-shells of one broad brain, rather than two separate ellipsoids.
+    // Phi spans only -pi/2..pi/2, so the sagittal edges meet along a narrow fissure.
+    function brainPoint(side, theta, phi, ridge) {
+      var st = Math.sin(theta), ct = Math.cos(theta);
+      phi = clamp(phi, -Math.PI / 2, Math.PI / 2);
+      var corrugation = 1 + 0.036 * Math.sin(theta * 11 + 2.3 * Math.sin(phi * 4))
+        + 0.024 * Math.sin(phi * 15 + theta * 5);
+      var fullness = Math.pow(Math.max(0, st), 0.77);
+      var x = side * (0.022 + 1.17 * fullness * Math.cos(phi) * corrugation);
+      var y = 0.85 * ct + 0.025 * Math.sin(theta * 3) - 0.02 * Math.cos(phi);
+      var z = 0.82 * st * Math.sin(phi) * corrugation;
+      // A small crown depression makes the two hemispheres legible without separating them.
+      y -= 0.045 * Math.exp(-Math.pow(x / 0.20, 2)) * Math.max(0, ct);
+      y *= 1 + 0.014 * Math.sin(theta * 10 + phi * 5);
+      if (ridge) { x *= 1.014; y *= 1.014; z *= 1.014; }
+      return { x: x, y: y, z: z, side: side };
+    }
+
+    for (var side = -1; side <= 1; side += 2) {
+      for (var lat = 1; lat <= 17; lat++) {
+        var theta = Math.PI * lat / 18;
+        for (var lon = 0; lon < 34; lon++) {
+          var phi = -Math.PI / 2 + Math.PI * (lon + (lat % 2) * 0.25) / 33.25;
+          nodes.push(brainPoint(side, theta, phi, false));
+        }
+      }
+      // The curled tracks suggest gyri; no rectangular latitude/longitude mesh.
+      for (var track = 0; track < 11; track++) {
+        var curve = [];
+        for (var k = 0; k <= 58; k++) {
+          var u = k / 58;
+          var th = 0.12 + 2.90 * u + 0.035 * Math.sin(u * 24 + track);
+          var ph = -Math.PI / 2 + Math.PI * (track + 0.25) / 11
+            + 0.19 * Math.sin(u * 24 + track * 1.6)
+            + 0.065 * Math.sin(u * 49 + track * 0.7);
+          curve.push(brainPoint(side, th, ph, true));
+        }
+        folds.push({ points: curve, side: side });
+      }
+      for (var belt = 0; belt < 3; belt++) {
+        var transverse = [];
+        for (var b = 0; b <= 65; b++) {
+          var a = -Math.PI / 2 + b / 65 * Math.PI;
+          transverse.push(brainPoint(side, 0.69 + belt * 0.72 + 0.11 * Math.sin(a * 8 + belt), a, true));
+        }
+        folds.push({ points: transverse, side: side, faint: true });
+      }
+    }
+
+    // A small tapered stem roots the two lobes and reinforces the brain silhouette.
+    for (var stp = 0; stp < 11; stp++) {
+      for (var sp = 0; sp < 12; sp++) {
+        var sa = tau * sp / 12;
+        var sy = stp / 10;
+        var radius = 0.20 * (1 - sy * 0.65);
+        nodes.push({ x: Math.cos(sa) * radius, y: -0.67 - sy * 0.45, z: -0.13 + Math.sin(sa) * radius - sy * 0.08, side: 0 });
+      }
+    }
+
+    // Nearest-neighbour edges are calculated once. No all-pairs work during animation.
+    var buckets = new Map(), cell = 0.22;
+    function bucketKey(x, y, z) { return x + ',' + y + ',' + z; }
+    nodes.forEach(function (p, i) {
+      var x = Math.floor(p.x / cell), y = Math.floor(p.y / cell), z = Math.floor(p.z / cell);
+      var key = bucketKey(x, y, z);
+      if (!buckets.has(key)) buckets.set(key, []);
+      buckets.get(key).push(i);
+    });
+    nodes.forEach(function (p, i) {
+      var cx = Math.floor(p.x / cell), cy = Math.floor(p.y / cell), cz = Math.floor(p.z / cell), nearest = [];
+      for (var dx = -1; dx <= 1; dx++) for (var dy = -1; dy <= 1; dy++) for (var dz = -1; dz <= 1; dz++) {
+        var candidates = buckets.get(bucketKey(cx + dx, cy + dy, cz + dz)) || [];
+        candidates.forEach(function (j) {
+          if (j <= i || nodes[j].side !== p.side) return;
+          var q = nodes[j], dist = Math.hypot(p.x - q.x, p.y - q.y, p.z - q.z);
+          if (dist < 0.205 && dist > 0.018) nearest.push({ j: j, d: dist });
+        });
+      }
+      nearest.sort(function (a, b) { return a.d - b.d; });
+      nearest.slice(0, 3).forEach(function (n) { edges.push({ a: i, b: n.j, side: p.side, d: n.d }); });
+    });
+
+    var positions = [
+      ['floatchat', -1, 0.78, 0.74], ['labtalk', 1, 0.91, 0.64],
+      ['gphem', -1, 1.55, 0.66], ['cinematics', 1, 1.69, 0.76],
+      ['learning', -1, 2.28, 0.89], ['about', 1, 2.38, 0.76]
+    ];
+    positions.forEach(function (row) {
+      var p = brainPoint(row[1], row[2], row[3], true);
+      p.key = row[0];
+      targets.push(p);
+    });
+    var targetByKey = {};
+    targets.forEach(function (p) { targetByKey[p.key] = p; });
+    pulseOrigin = targetByKey[selected];
+
+    function project(p, yAngle, pAngle) {
+      var cy = Math.cos(yAngle), sy = Math.sin(yAngle), cp = Math.cos(pAngle), sp = Math.sin(pAngle);
+      var rx = p.x * cy + p.z * sy;
+      var rz = -p.x * sy + p.z * cy;
+      var ry = p.y * cp - rz * sp;
+      rz = p.y * sp + rz * cp;
+      var perspective = 4.8 / (4.8 - rz);
+      var scale = Math.min(width * 0.39, height * 0.375);
+      return { x: width * 0.5 + rx * scale * perspective, y: height * 0.455 - ry * scale * perspective, z: rz, s: perspective, side: p.side, key: p.key };
+    }
+
+    function rgbaForSide(s, opacity) { return rgba(s > 0 ? rightRGB : leftRGB, opacity); }
+    function draw(now) {
+      if (destroyed || !width || !height) return;
+      var dt = lastFrame ? Math.min(50, now - lastFrame) : 16;
+      lastFrame = now;
+      if (running && visible && intersecting) animationTime += dt;
+      var ease = reduced ? 1 : 0.18;
+      yaw += (wantedYaw - yaw) * ease;
+      pitch += (wantedPitch - pitch) * ease;
+      var idleSway = running && !drag && !reduced ? Math.sin(animationTime / 6000) * 0.035 : 0;
+      var currentYaw = yaw + idleSway, currentPitch = pitch;
+      var pulseAge = reduced ? 2 : (now - pulseStarted) / pulseDuration;
+      var pulseActive = pulseAge >= 0 && pulseAge <= 1;
+
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+      ctx.clearRect(0, 0, width, height);
+      // Transparent atmosphere leaves the product shell in control of the background.
+      var glow = ctx.createRadialGradient(width * 0.47, height * 0.43, 2, width * 0.47, height * 0.43, Math.min(width, height) * 0.55);
+      glow.addColorStop(0, rgba(leftRGB, 0.055));
+      glow.addColorStop(0.6, rgba(rightRGB, 0.025));
+      glow.addColorStop(1, rgba(leftRGB, 0));
+      ctx.fillStyle = glow; ctx.fillRect(0, 0, width, height);
+
+      // Quiet floor ellipse places the sculpture without resembling a second data chart.
+      ctx.strokeStyle = palette.grid; ctx.globalAlpha = 0.55; ctx.lineWidth = 0.7;
+      ctx.beginPath(); ctx.ellipse(width * 0.5, height * 0.93, Math.min(width * 0.27, height * 0.31), height * 0.026, 0, 0, tau); ctx.stroke();
+      ctx.globalAlpha = 1;
+
+      projected.length = nodes.length;
+      for (var i = 0; i < nodes.length; i++) projected[i] = project(nodes[i], currentYaw, currentPitch);
+      var hotTarget = targetByKey[hovered || selected];
+      var weights = new Float32Array(nodes.length);
+      var waves = new Float32Array(nodes.length);
+      for (var n = 0; n < nodes.length; n++) {
+        var p = nodes[n];
+        var dist = Math.hypot(p.x - hotTarget.x, p.y - hotTarget.y, p.z - hotTarget.z);
+        weights[n] = Math.max(0, 1 - dist / 0.72);
+        if (pulseActive) {
+          var pd = Math.hypot(p.x - pulseOrigin.x, p.y - pulseOrigin.y, p.z - pulseOrigin.z);
+          waves[n] = Math.exp(-Math.pow((pd - pulseAge * 3.1) / 0.12, 2)) * (1 - pulseAge * 0.45);
+        }
+      }
+
+      for (var e = 0; e < edges.length; e++) {
+        var edge = edges[e], pa = projected[edge.a], pb = projected[edge.b];
+        var depth = clamp(((pa.z + pb.z) * 0.5 + 1) / 2, 0, 1);
+        var opacity = 0.025 + depth * 0.105 + Math.max(weights[edge.a], weights[edge.b]) * 0.10 + Math.max(waves[edge.a], waves[edge.b]) * 0.5;
+        ctx.strokeStyle = rgbaForSide(edge.side, Math.min(0.85, opacity));
+        ctx.lineWidth = 0.55;
+        ctx.beginPath(); ctx.moveTo(pa.x, pa.y); ctx.lineTo(pb.x, pb.y); ctx.stroke();
+      }
+
+      for (var f = 0; f < folds.length; f++) {
+        var fold = folds[f], last = project(fold.points[0], currentYaw, currentPitch);
+        for (var v = 1; v < fold.points.length; v++) {
+          var next = project(fold.points[v], currentYaw, currentPitch);
+          var foldDepth = clamp((next.z + 1) / 2, 0, 1);
+          ctx.strokeStyle = rgbaForSide(fold.side, (0.07 + foldDepth * 0.42) * (fold.faint ? 0.55 : 1));
+          ctx.lineWidth = fold.faint ? 0.7 : 1.15;
+          ctx.beginPath(); ctx.moveTo(last.x, last.y); ctx.lineTo(next.x, next.y); ctx.stroke();
+          last = next;
+        }
+      }
+
+      for (var j = 0; j < projected.length; j++) {
+        var point = projected[j];
+        var pointDepth = clamp((point.z + 1) / 2, 0, 1);
+        var alpha = 0.14 + pointDepth * 0.55 + weights[j] * 0.22 + waves[j] * 0.65;
+        var radius = (0.58 + pointDepth * 0.55 + weights[j] * 0.25 + waves[j] * 0.8) * point.s;
+        ctx.fillStyle = rgbaForSide(point.side, Math.min(1, alpha));
+        ctx.beginPath(); ctx.arc(point.x, point.y, radius, 0, tau); ctx.fill();
+      }
+
+      // A few travelling impulses animate actual edges instead of drifting free particles.
+      if (running && !reduced) {
+        for (var impulse = 0; impulse < 25; impulse++) {
+          var progress = animationTime / (1400 + (impulse % 5) * 210) + impulse * 0.273;
+          var cycle = Math.floor(progress), step = progress - cycle;
+          var edgeIndex = (impulse * 137 + cycle * 61) % edges.length;
+          var link = edges[edgeIndex], from = projected[link.a], to = projected[link.b];
+          var px = from.x + (to.x - from.x) * step, py = from.y + (to.y - from.y) * step;
+          var opacityPulse = Math.sin(step * Math.PI) * clamp((from.z + 1.4) / 2.4, 0.12, 1);
+          ctx.shadowBlur = 7; ctx.shadowColor = link.side > 0 ? palette.right : palette.left;
+          ctx.fillStyle = rgba(activeRGB, opacityPulse);
+          ctx.beginPath(); ctx.arc(px, py, 1.65, 0, tau); ctx.fill();
+        }
+        ctx.shadowBlur = 0;
+      }
+
+      projectedTargets = targets.map(function (t) { return project(t, currentYaw, currentPitch); });
+      for (var h = 0; h < projectedTargets.length; h++) {
+        var target = projectedTargets[h], active = target.key === selected, over = target.key === hovered;
+        var color = target.side > 0 ? rightRGB : leftRGB;
+        var beat = running && !reduced ? Math.sin(animationTime / 600 + h) * 0.5 + 0.5 : 0.5;
+        var haloR = (active || over ? 16 : 11) + beat * (active ? 2 : 0.8);
+        var halo = ctx.createRadialGradient(target.x, target.y, 0, target.x, target.y, haloR);
+        halo.addColorStop(0, rgba(color, active || over ? 0.38 : 0.17)); halo.addColorStop(1, rgba(color, 0));
+        ctx.fillStyle = halo; ctx.beginPath(); ctx.arc(target.x, target.y, haloR, 0, tau); ctx.fill();
+        ctx.strokeStyle = rgba(color, active || over ? 0.95 : 0.45); ctx.lineWidth = active || over ? 1.4 : 0.8;
+        ctx.beginPath(); ctx.arc(target.x, target.y, active || over ? 8.5 : 6, 0, tau); ctx.stroke();
+        ctx.fillStyle = active || over ? palette.active : rgba(color, 0.95);
+        ctx.beginPath(); ctx.arc(target.x, target.y, active || over ? 3.7 : 2.8, 0, tau); ctx.fill();
+      }
+
+      // Only the focused label is shown, avoiding collisions with the six native project buttons.
+      var labelKey = hovered || selected;
+      var labelTarget = projectedTargets.find(function (t) { return t.key === labelKey; });
+      if (labelTarget && width >= 380) {
+        var text = labels[labelKey];
+        ctx.font = '500 12px ui-monospace, SFMono-Regular, Consolas, monospace';
+        var measured = ctx.measureText(text).width;
+        var direction = labelTarget.x < width * 0.5 ? -1 : 1;
+        var lx = labelTarget.x + direction * 35;
+        var ly = labelTarget.y - 21;
+        if (direction < 0) lx = Math.max(measured + 12, lx); else lx = Math.min(width - measured - 12, lx);
+        ctx.lineWidth = 0.8; ctx.strokeStyle = rgbaForSide(labelTarget.side, 0.6);
+        ctx.beginPath(); ctx.moveTo(labelTarget.x + direction * 11, labelTarget.y - 4); ctx.lineTo(lx, ly + 5); ctx.stroke();
+        ctx.fillStyle = palette.text; ctx.textAlign = direction < 0 ? 'right' : 'left'; ctx.textBaseline = 'bottom';
+        ctx.shadowBlur = 5; ctx.shadowColor = '#071018'; ctx.fillText(text, lx, ly); ctx.shadowBlur = 0;
+      }
+    }
+
+    function needsFrames(now) {
+      return !destroyed && visible && intersecting && (running || !!drag || now < motionUntil || (!reduced && now - pulseStarted < pulseDuration));
+    }
+    function tick(now) {
+      raf = 0;
+      if (destroyed) return;
+      // 30fps is enough for the slow sculpture and inexpensive on mobile browsers.
+      if (now - lastFrame >= 31 || !lastFrame) draw(now);
+      if (needsFrames(now)) raf = requestAnimationFrame(tick);
+    }
+    function schedule() { if (!raf && !destroyed && visible && intersecting) raf = requestAnimationFrame(tick); }
+    function redraw() { draw(performance.now()); schedule(); }
+    function resize() {
+      var rect = canvas.getBoundingClientRect();
+      width = Math.max(1, rect.width); height = Math.max(1, rect.height);
+      dpr = Math.min(2, window.devicePixelRatio || 1);
+      canvas.width = Math.round(width * dpr); canvas.height = Math.round(height * dpr);
+      redraw();
+    }
+    function localPoint(event) {
+      var rect = canvas.getBoundingClientRect();
+      return { x: event.clientX - rect.left, y: event.clientY - rect.top };
+    }
+    function nearestHit(point) {
+      var best = null, bestDistance = 25;
+      projectedTargets.forEach(function (p) {
+        var d = Math.hypot(p.x - point.x, p.y - point.y);
+        if (d < bestDistance) { best = p.key; bestDistance = d; }
+      });
+      return best;
+    }
+    function setHover(key) {
+      if (hovered === key) return;
+      hovered = key;
+      if (options.onHover) options.onHover(key);
+      if (!running) redraw();
+    }
+    function startPulse() {
+      pulseOrigin = targetByKey[selected];
+      pulseStarted = performance.now();
+      if (reduced) redraw(); else schedule();
+    }
+    function select(key, notify) {
+      if (!targetByKey[key]) return;
+      selected = key;
+      startPulse();
+      redraw();
+      if (notify && options.onSelect) options.onSelect(key);
+    }
+    function down(event) {
+      if (event.button !== undefined && event.button !== 0) return;
+      var p = localPoint(event);
+      drag = { id: event.pointerId, x: p.x, y: p.y, oldX: p.x, oldY: p.y, moved: false };
+      try { canvas.setPointerCapture(event.pointerId); } catch (_) {}
+      canvas.style.cursor = 'grabbing';
+      schedule();
+    }
+    function move(event) {
+      var p = localPoint(event);
+      if (drag && drag.id === event.pointerId) {
+        if (Math.hypot(p.x - drag.x, p.y - drag.y) > 6 && !drag.moved) {
+          drag.moved = true;
+          if (options.onDrag) options.onDrag();
+        }
+        if (drag.moved) {
+          wantedYaw += (p.x - drag.oldX) * 0.007;
+          wantedPitch = clamp(wantedPitch + (p.y - drag.oldY) * 0.005, -0.65, 0.7);
+          motionUntil = performance.now() + 500;
+          setHover(null); schedule();
+        }
+        drag.oldX = p.x; drag.oldY = p.y;
+      } else {
+        setHover(nearestHit(p));
+      }
+    }
+    function up(event) {
+      if (!drag || drag.id !== event.pointerId) return;
+      var click = !drag.moved, point = localPoint(event);
+      drag = null; canvas.style.cursor = 'grab';
+      try { canvas.releasePointerCapture(event.pointerId); } catch (_) {}
+      if (click) { var key = nearestHit(point); if (key) select(key, true); }
+      motionUntil = performance.now() + 400;
+      schedule();
+    }
+    function cancel() { drag = null; canvas.style.cursor = 'grab'; setHover(null); }
+    function leave() { if (!drag) setHover(null); }
+    function visibility() { visible = !document.hidden; lastFrame = 0; if (visible) redraw(); }
+
+    canvas.style.cursor = 'grab';
+    canvas.style.touchAction = 'pan-y';
+    canvas.addEventListener('pointerdown', down);
+    canvas.addEventListener('pointermove', move);
+    canvas.addEventListener('pointerup', up);
+    canvas.addEventListener('pointercancel', cancel);
+    canvas.addEventListener('pointerleave', leave);
+    document.addEventListener('visibilitychange', visibility);
+    var observer = new ResizeObserver(resize);
+    observer.observe(canvas);
+    var intersection = typeof IntersectionObserver !== 'undefined' ? new IntersectionObserver(function (entries) {
+      intersecting = entries[0].isIntersecting;
+      if (intersecting) { lastFrame = 0; redraw(); }
+    }) : null;
+    if (intersection) intersection.observe(canvas);
+    resize();
+
+    return {
+      select: function (key) { select(key, false); },
+      pulse: startPulse,
+      setRunning: function (value) {
+        running = !!value;
+        // Explicitly resuming motion is a user preference, even when the initial preference was reduced.
+        if (running) reduced = false;
+        lastFrame = 0;
+        redraw();
+      },
+      reset: function () { wantedYaw = -0.13; wantedPitch = 0.12; motionUntil = performance.now() + 700; redraw(); },
+      getState: function () {
+        return { selected: selected, hovered: hovered, running: running, yaw: yaw, pitch: pitch, width: width, height: height,
+          nodeCount: nodes.length, edgeCount: edges.length,
+          hotspots: projectedTargets.map(function (p) { return { key: p.key, x: p.x, y: p.y, z: p.z }; }) };
+      },
+      destroy: function () {
+        destroyed = true; if (raf) cancelAnimationFrame(raf);
+        observer.disconnect(); if (intersection) intersection.disconnect();
+        canvas.removeEventListener('pointerdown', down); canvas.removeEventListener('pointermove', move);
+        canvas.removeEventListener('pointerup', up); canvas.removeEventListener('pointercancel', cancel);
+        canvas.removeEventListener('pointerleave', leave); document.removeEventListener('visibilitychange', visibility);
+      }
+    };
+  };
+})();
+
+</script>
+<!-- BRAIN_ENGINE_END -->
+<script>
+(() => {
+  const root = document.getElementById('eklavy-neural-preview');
+  if (!root) return;
+  const q = s => root.querySelector(s);
+  const regions = {
+    floatchat: { name:'FloatChat', region:'Ocean research', category:'Ocean data × AI', mark:'~', color:'#74eed6', tint:'#12302d', description:'Explore ocean data through natural language, visualizations and research workflows.', tags:['Ocean science','AI exploration'], url:'https://github.com/EklavyPatel/floatchat', link:'Explore the repository' },
+    labtalk: { name:'LabTalk', region:'Health communication', category:'Medical reports, made clearer', mark:'+', color:'#b4a3ff', tint:'#292141', description:'A project that explains medical reports in plain language and helps people prepare questions for their doctor.', tags:['Report explanations','Top-10 finalist'], url:'https://github.com/EklavyPatel/LabTalk', link:'Explore the repository' },
+    gphem: { name:'GPHEM', region:'Practical systems', category:'Exam seating management', mark:'=', color:'#74eed6', tint:'#12302d', description:'An exam seating system built for a college, with student allocation, room layouts and real exam-day use.', tags:['Allocation','Real users'], url:'https://gphem.onrender.com/', link:'Open the exam seating system' },
+    cinematics: { name:'CineMaTiCs', region:'Creative experiments', category:'API hackathon project', mark:'>', color:'#b4a3ff', tint:'#292141', description:'Entertainment discovery, community interaction and trivia. Built with my teammate for MSTC API Blitz.', tags:['APIs','2nd place'], url:'https://github.com/EklavyPatel/MICROSOFT-TEAM-BLITZ', link:'Explore the repository' },
+    learning: { name:'Always learning', region:'Learning & growth', category:'Python · NumPy · pandas', mark:'{}', color:'#74eed6', tint:'#12302d', description:'Building my foundations in Python and data analysis, while exploring DSA, competitive programming and machine learning.', tags:['Foundations first','DSA & ML'], url:'https://github.com/EklavyPatel', link:'Follow the journey' },
+    about: { name:'The builder', region:'Identity', category:'Eklavy Patel · BS-MS DSAI', mark:'E', color:'#b4a3ff', tint:'#292141', description:'A first-year Data Science & AI student in India. I use AI agents to build projects and keep learning how the systems work.', tags:['Student','AI-assisted building'], url:'https://github.com/EklavyPatel', link:'Visit my GitHub' }
+  };
+  let selected = 'floatchat';
+  const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  let running = !reduced;
+  let brain;
+  function select(key) {
+    if (!Object.hasOwn(regions,key)) return;
+    selected = key;
+    const item = regions[key];
+    root.dataset.selected = key;
+    q('.nb-region-name').textContent = item.region;
+    q('.nb-node-dot').style.background = item.color;
+    q('.nb-project-mark').textContent = item.mark;
+    q('.nb-project-mark').style.color = item.color;
+    q('.nb-project-mark').style.background = item.tint;
+    q('.nb-project-title').textContent = item.name;
+    q('.nb-category').textContent = item.category;
+    q('.nb-category').style.color = item.color;
+    q('.nb-description').textContent = item.description;
+    q('.nb-tags').replaceChildren(...item.tags.map(text => {
+      const el = document.createElement('span'); el.className = 'nb-tag'; el.textContent = text; return el;
+    }));
+    q('.nb-project-link').textContent = item.link;
+    q('.nb-project-link').href = item.url;
+    root.querySelectorAll('[data-region]').forEach(button => button.setAttribute('aria-pressed', String(button.dataset.region === key)));
+    if (brain) brain.select(key);
+  }
+  function updateMotionButton() {
+    const button = q('[data-action="motion"]');
+    button.textContent = running ? 'Pause motion' : 'Resume motion';
+    button.setAttribute('aria-pressed', String(!running));
+  }
+  root.querySelectorAll('[data-region]').forEach(button => button.addEventListener('click',() => select(button.dataset.region)));
+  if (typeof window.NeuralBrainView === 'function') {
+    brain = window.NeuralBrainView(q('canvas'), {onSelect:select, reducedMotion:reduced});
+    brain.select(selected);
+    brain.setRunning(running);
+    root._brain = brain;
+  } else {
+    q('.nb-announcement').textContent = 'Use the region buttons to explore the profile.';
+  }
+  q('[data-action="pulse"]').addEventListener('click',() => {
+    if (brain) brain.pulse();
+    q('.nb-announcement').textContent = 'Neural pulse sent from ' + regions[selected].name + '.';
+  });
+  q('[data-action="motion"]').addEventListener('click',() => {
+    running = !running;
+    if (brain) brain.setRunning(running);
+    updateMotionButton();
+  });
+  q('[data-action="reset"]').addEventListener('click',() => {
+    if (brain) brain.reset();
+    select('floatchat');
+    q('.nb-announcement').textContent = 'Brain view reset. FloatChat selected.';
+  });
+  select(selected);
+  updateMotionButton();
+})();
+</script>
+
+<script>
+(() => {
+  const root = document.getElementById('eklavy-neural-preview');
+  const btn = root.querySelector('.nb-refresh'), status = root.querySelector('.nb-stats-status');
+  const account = 'EklavyPatel';
+  const api = 'https://api.github.com/users/' + account;
+  const snapshot = {repos:15, followers:null, stars:null};
+  const fmt = new Intl.NumberFormat('en');
+  const isCount = n => Number.isSafeInteger(n) && n >= 0;
+  let displayed = {...snapshot}, lastSuccessful = null, busy = false;
+  function paint(values) {
+    for (const [key, value] of Object.entries(values)) {
+      root.querySelector('[data-stat="'+key+'"]').textContent = isCount(value) ? fmt.format(value) : '—';
+    }
+  }
+  async function getJSON(url, signal) {
+    const response = await fetch(url, {signal, credentials:'omit', headers:{Accept:'application/vnd.github+json'}});
+    if (!response.ok) throw new Error('GitHub returned HTTP '+response.status);
+    return response;
+  }
+  async function profile(signal) {
+    const data = await (await getJSON(api,signal)).json();
+    if (String(data.login).toLowerCase() !== account.toLowerCase() || !isCount(data.public_repos) || !isCount(data.followers)) throw new Error('Unexpected profile response');
+    return {repos:data.public_repos,followers:data.followers};
+  }
+  async function repoStars(signal) {
+    let total = 0;
+    const seen = new Set();
+    for (let page = 1; page <= 100; page++) {
+      const url = api + '/repos?type=owner&sort=full_name&direction=asc&per_page=100&page='+page;
+      const response = await getJSON(url,signal);
+      const list = await response.json();
+      if (!Array.isArray(list) || list.length > 100) throw new Error('Unexpected repository list');
+      for (const repo of list) {
+        if (repo.private || String(repo.owner?.login).toLowerCase() !== account.toLowerCase() || !isCount(repo.stargazers_count) || !repo.id || seen.has(repo.id)) throw new Error('Incomplete public repository data');
+        seen.add(repo.id); total += repo.stargazers_count;
+      }
+      if (list.length < 100 || (response.headers.get('Link') && !/rel="next"/.test(response.headers.get('Link')))) return {count:seen.size, stars:total};
+    }
+    throw new Error('Repository list too large to finish safely');
+  }
+  async function refresh() {
+    if (busy) return;
+    busy = true; btn.disabled = true; status.textContent = 'Fetching public GitHub statistics…';
+    const controller = new AbortController();
+    const timer = setTimeout(() => controller.abort(), 12000);
+    try {
+      const [p,r] = await Promise.allSettled([profile(controller.signal),repoStars(controller.signal)]);
+      const profileOK = p.status === 'fulfilled', reposOK = r.status === 'fulfilled';
+      if (profileOK || reposOK) {
+        // A fresh partial response should never silently mix old numbers with new ones.
+        displayed = {repos:profileOK ? p.value.repos : r.value.count, followers:profileOK ? p.value.followers : null, stars:reposOK && (!profileOK || r.value.count === p.value.repos) ? r.value.stars : null};
+        lastSuccessful = new Date();
+        paint(displayed);
+        const partial = displayed.followers === null || displayed.stars === null;
+        status.textContent = (partial ? 'Partial public GitHub data' : 'Live public GitHub data') + ' · ' + lastSuccessful.toLocaleString() + (partial ? ' · — means unavailable' : '');
+      } else {
+        status.textContent = lastSuccessful ? 'Refresh unavailable · showing last fetched figures ('+lastSuccessful.toLocaleString()+')' : 'Offline or GitHub rate limited · repository snapshot: 19 Dec 2026 · — means unavailable';
+      }
+    } catch (_) {
+      status.textContent = lastSuccessful ? 'Refresh failed · showing last fetched figures' : 'GitHub unavailable · snapshot: 19 Dec 2026';
+    } finally {
+      clearTimeout(timer); busy = false; btn.disabled = false;
+    }
+  }
+  paint(displayed);
+  btn.addEventListener('click', refresh);
+  refresh();
+})();
+</script>
+
+<noscript><p style="color:#b0bed0;font-family:system-ui;padding:16px;">Enable JavaScript to rotate the brain and load GitHub statistics. <a href="https://github.com/EklavyPatel">View my GitHub profile.</a></p></noscript>
+</main></body></html>

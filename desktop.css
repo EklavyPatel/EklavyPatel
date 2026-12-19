@@ -1,0 +1,63 @@
+*{box-sizing:border-box}
+:root{color-scheme:dark;--red:#ff5266;--ice:#a2daff;--dim:#b1a9b8;--line:#37313b;font:15px/1.55 ui-monospace,Consolas,monospace}
+body{margin:0;background:#07070b;color:#faf5f5;height:100dvh;display:grid;grid-template-rows:48px 1fr auto;overflow:hidden}
+body,button,a,input{font-family:inherit}
+header,nav,.bar,.row,form{display:flex;align-items:center;gap:14px}
+header{padding:0 3vw;border-bottom:1px solid var(--line);background:#100e14}
+header b{letter-spacing:2px}i,em{color:var(--red);font-style:normal}
+.path,small,time{color:var(--dim)}
+button,input{background:none;color:inherit;border:none;font-size:inherit}
+button,a{cursor:pointer;border-radius:6px;padding:6px 10px}
+a{color:var(--ice);text-underline-offset:4px;display:inline-block}
+button:hover,a:hover,button[aria-pressed=true]{background:#35202b;color:white}
+:focus-visible{outline:2px solid var(--ice)}
+#restart{margin-left:auto;color:var(--red)}
+main{min-height:0;position:relative;overflow:hidden;background:radial-gradient(ellipse at 76% 40%,#390a17aa,transparent 50%),linear-gradient(90deg,#ffffff06 1px,transparent 1px),linear-gradient(#ffffff06 1px,transparent 1px);background-size:auto,36px 36px,36px 36px}
+.wall{position:absolute;top:48%;right:2%;width:42%;text-align:center;transform:translateY(-50%);pointer-events:none}
+.wall img{width:100%;max-width:65vh;mask-image:radial-gradient(ellipse closest-side,#000 66%,transparent 100%)}
+h1{font:900 clamp(24px,4.2vw,76px)/1 Arial,sans-serif;letter-spacing:-.06em;margin:-3% 0 0}
+.wall p{letter-spacing:.28em;color:#cec4ce}
+nav{justify-content:center;gap:5px;padding:8px;border-top:1px solid var(--line);background:#100e14}
+nav button{font-size:13px;min-width:84px;border-bottom:2px solid transparent}
+nav button[aria-pressed=true]{border-color:var(--red)}
+nav svg{display:block;margin:0 auto 4px;color:var(--red);filter:drop-shadow(0 0 7px #ff003c70)}
+section{position:absolute;width:min(640px,92%);height:min(438px,94%);border:1px solid #52414d;border-radius:13px;overflow:hidden;box-shadow:0 24px 64px #0009;background:#0e0d13f7;display:flex;flex-direction:column}
+[hidden]{display:none!important}
+section.max{inset:0!important;height:100%!important;width:100%!important}
+.bar{background:#1b171f;border-bottom:1px solid var(--line);padding:6px 10px 6px 18px;gap:2px;cursor:grab;touch-action:none;user-select:none}
+.bar b{font-size:13px;letter-spacing:.06em;margin-right:auto;color:#e5dce7}
+.bar button{font-size:18px;line-height:1}
+.bar button:last-child{color:var(--red)}
+.content{padding:20px;overflow:auto;overscroll-behavior:contain}
+.content img{max-width:100%;display:block;margin:10px auto}
+h2{font-size:20px;margin:0 0 10px}
+pre{white-space:pre-wrap;overflow-wrap:anywhere;margin:8px 0;font:inherit}
+#history{color:var(--ice)}
+#history .command{color:#fff}
+form{gap:8px;flex-wrap:wrap;color:var(--red)}
+input{min-width:80px;flex:1;color:white;padding:4px;caret-color:var(--red)}
+input:focus{outline:none}
+form:focus-within{box-shadow:0 1px #633443}
+.row{flex-wrap:wrap;gap:6px}
+.row button,.file,#boot button{border:1px solid var(--line);color:var(--ice)}
+.file{display:flex;width:100%;align-items:center;gap:14px;margin:10px 0;text-align:left}
+.file small{margin-left:auto}
+.file img{margin:0;width:72px;height:40px;object-fit:cover;border-radius:4px}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.stats div{padding:10px;background:#1d1921;border-radius:8px;font-size:12px}
+.stats b{display:block;color:var(--red);font-size:23px}
+#boot{width:min(490px,94%);background:#0b0a0f;border:1px solid #793246;border-radius:12px;color:var(--ice);padding:24px}
+#boot::backdrop{background:#060609f5}
+#boot b{color:var(--red)}
+#boot pre{min-height:168px;font-size:13px}
+progress{accent-color:var(--red);width:100%;margin:10px 0}
+@media(max-width:760px){
+:root{font-size:14px}.path,.bar button:nth-of-type(2){display:none}
+header{gap:5px}.wall{width:96%}
+section{width:calc(100% - 16px)!important;height:calc(100% - 16px)!important;inset:8px!important}
+.content{padding:14px}.bar{cursor:default}
+nav{gap:0;padding:6px 0 max(6px,env(safe-area-inset-bottom))}
+nav button{font-size:11px;min-width:0;flex:1;padding:6px 1px}
+input{font-size:16px}.file{gap:8px}.stats div{padding:5px;font-size:11px}
+}
+@media(prefers-reduced-motion:reduce){.wall img{content:url(assets/aura-still.svg);mask-image:none}.wall h1,.wall p{display:none}}

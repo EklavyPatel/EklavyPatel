@@ -3,6 +3,10 @@
   <img src="assets/aura.svg" width="100%" alt="AURA OS • Eklavy Patel • BS–MS student in Data Science and AI">
 </picture>
 
+**AURA OS**　[Download desktop ↓](https://github.com/EklavyPatel/EklavyPatel/archive/refs/heads/main.zip) · [Setup guide](SETUP.md)
+
+Extract the ZIP and open <code>index.html</code>. Try <code>open floatchat</code>, <code>stats</code> or <code>help</code>.
+
 <picture>
   <source media="(prefers-reduced-motion: reduce) and (max-width: 680px)" srcset="assets/shell-mobile-still.svg">
   <source media="(prefers-reduced-motion: reduce)" srcset="assets/shell-still.svg">
@@ -35,6 +39,19 @@ Joins the names in the app directory into one line. Each project below links to 
 </details>
 </details>
 
+### `~/system`　Activity
+
+[![Public repositories](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FEklavyPatel&query=%24.public_repos&label=repos&color=ff5266&style=flat-square)](https://github.com/EklavyPatel?tab=repositories)
+[![Stars](https://img.shields.io/github/stars/EklavyPatel?style=flat-square&color=85ceff)](https://github.com/EklavyPatel?tab=repositories)
+[![Followers](https://img.shields.io/github/followers/EklavyPatel?style=flat-square&color=ff5266)](https://github.com/EklavyPatel?tab=followers)
+![Profile views](https://komarev.com/ghpvc/?username=EklavyPatel&label=PROFILE+VIEWS&color=d92b46&style=flat-square)
+
+![My GitHub contribution calendar](assets/activity.svg)
+
+### `~/tools`　Toolkit
+
+![Python, NumPy, pandas, JavaScript, HTML, CSS and Git](assets/tools.svg)
+
 ### `~/apps`　Project launcher
 
 [![FloatChat • Explore ocean data • Open repository](assets/launch-0.svg)](https://github.com/EklavyPatel/floatchat)
@@ -54,6 +71,10 @@ Turn a blood report and questions in English or Hinglish into a PDF for a doctor
 Discover films, explore soundtracks, and play trivia with friends. Our team took **second place** at the MSTC API hackathon.
 
 [Launch CineMaTicS ↗](https://microsoft-team-blitz.onrender.com/) · [Source](https://github.com/EklavyPatel/MICROSOFT-TEAM-BLITZ) · [Video demo](https://youtu.be/15S88n0QHyw)
+
+### `~/contact`　Connect
+
+[GitHub profile](https://github.com/EklavyPatel) · [FloatChat issues](https://github.com/EklavyPatel/floatchat/issues) · [LabTalk issues](https://github.com/EklavyPatel/LabTalk/issues) · [CineMaTicS issues](https://github.com/EklavyPatel/MICROSOFT-TEAM-BLITZ/issues)
 
 ---
 
