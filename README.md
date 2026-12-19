@@ -1,38 +1,43 @@
-![Eklavy Patel • Data Science and AI • A rooftop cat watches the sun set over a pixel city](assets/afterglow.svg)
+![AURA OS • Eklavy Patel • BS–MS student in Data Science and AI](assets/aura.svg)
 
-I'm **Eklavy**, a BS–MS student in Data Science & AI. I like building things you can explore. Dive through ocean measurements, try a sample blood report, or explore a movie soundtrack.
+### `~/apps`　Project launcher
 
-[![FloatChat — Explore the ocean in 3D](assets/ocean.svg)](https://github.com/EklavyPatel/floatchat)
+[![FloatChat • Explore ocean data • Open repository](assets/launch-0.svg)](https://github.com/EklavyPatel/floatchat)
 
-Pick an Argo float in the Indian Ocean, compare readings at different depths, and trace each measurement back to its original NetCDF file.
+Explore Indian Ocean measurements in 3D, from the surface down to a single Argo float reading.
 
-[Explore the globe ↗](https://floatchat-ocean.onrender.com/#start) · [Source code](https://github.com/EklavyPatel/floatchat) · [Scientific methods](https://github.com/EklavyPatel/floatchat/blob/main/docs/hackfinity27/VALIDATION.md)
+[Launch FloatChat ↗](https://floatchat-ocean.onrender.com/#start) · [Source](https://github.com/EklavyPatel/floatchat) · [Methods](https://github.com/EklavyPatel/floatchat/blob/main/docs/hackfinity27/VALIDATION.md)
 
-[![LabTalk — Prepare for a doctor visit • Top 10 finalist](assets/lab.svg)](https://github.com/EklavyPatel/LabTalk)
+[![LabTalk • Top 10 finalist • Open repository](assets/launch-1.svg)](https://github.com/EklavyPatel/LabTalk)
 
-My **solo hackathon project** made the top 10. LabTalk lets patients check blood counts against their report, add questions in English or Hinglish, and save a PDF for their doctor.
+Turn a blood report and questions in English or Hinglish into a PDF for a doctor visit. My solo hackathon entry finished in the **top 10**.
 
-[Try a sample report ↗](https://labtalk.pages.dev/) · [Source code](https://github.com/EklavyPatel/LabTalk) · [Telegram walkthrough](https://github.com/EklavyPatel/LabTalk/blob/main/docs/telegram-walkthrough.md)
+[Launch LabTalk ↗](https://labtalk.pages.dev/) · [Source](https://github.com/EklavyPatel/LabTalk) · [Telegram walkthrough](https://github.com/EklavyPatel/LabTalk/blob/main/docs/telegram-walkthrough.md)
 
-[![CineMaTicS — Movies, soundtracks and trivia • Second place](assets/cinema.svg)](https://github.com/EklavyPatel/MICROSOFT-TEAM-BLITZ)
+[![CineMaTicS • Second place • Open repository](assets/launch-2.svg)](https://github.com/EklavyPatel/MICROSOFT-TEAM-BLITZ)
 
-Our team took **second place** at the MSTC API hackathon. We built a place for friends to explore films and soundtracks and play trivia together.
+Discover films, explore soundtracks, and play trivia with friends. Our team took **second place** at the MSTC API hackathon.
 
-[Watch the walkthrough ↗](https://youtu.be/15S88n0QHyw) · [Source code](https://github.com/EklavyPatel/MICROSOFT-TEAM-BLITZ) · [Open the app](https://microsoft-team-blitz.onrender.com/)
+[Launch CineMaTicS ↗](https://microsoft-team-blitz.onrender.com/) · [Source](https://github.com/EklavyPatel/MICROSOFT-TEAM-BLITZ) · [Video demo](https://youtu.be/15S88n0QHyw)
 
 ---
 
-**On my desk**　`Python`　`NumPy`　`pandas`　`Algorithms`　`Machine learning`
-
 <details>
-<summary>🐈 Found the rooftop cat? Open its secret archive.</summary>
+<summary><code>$ cat learning.md</code>　What I'm studying</summary>
 
-<br>
-
-![My original profile animation, a glowing neural network connecting six regions](assets/neural-brain.gif)
-
-The first version of this profile connected my projects like neurons. The city came later.
+I'm building my Python skills with NumPy and pandas while studying algorithms and machine learning.
 
 </details>
 
-[Browse all my repositories →](https://github.com/EklavyPatel?tab=repositories)
+<details>
+<summary><code>$ ls -a ~/.wallpapers</code>　Hidden gallery</summary>
+
+#### Afterglow
+![Pixel city at sunset with a rooftop cat](assets/afterglow.svg)
+
+#### Neural Brain
+![Animated neural map of my projects](assets/neural-brain.gif)
+
+</details>
+
+[`$ ls ~/repos →`　Browse all repositories](https://github.com/EklavyPatel?tab=repositories)
