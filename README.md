@@ -1,67 +1,29 @@
-<div align="center">
+![Eklavy Patel — Data Science and AI](./assets/eklavy.svg)
 
-[![Eklavy Patel — Neural Brain profile. Click to explore.](assets/neural-brain.gif)](https://eklavypatel.github.io/EklavyPatel/)
+I'm **Eklavy**, a BS–MS student in Data Science & AI. I build tools that make complex data easier to explore, from ocean measurements to blood test reports.
 
-# Eklavy Patel
+## Selected work
 
-**BS-MS Data Science & AI · First-year student · Building with AI**
+### [FloatChat](https://github.com/EklavyPatel/floatchat)　🌊
 
-[Launch the interactive neural brain](https://eklavypatel.github.io/EklavyPatel/) · [GitHub repositories](https://github.com/EklavyPatel?tab=repositories)
+How does the Indian Ocean change as you dive deeper? Pick a float on the globe, compare measurements in 3D, and trace each result back to its original NetCDF file.
 
-</div>
+[Explore the globe ↗](https://floatchat-ocean.onrender.com/#start) · [Read the science](https://github.com/EklavyPatel/floatchat/blob/main/docs/hackfinity27/VALIDATION.md)
 
-## Explore my work
+### [LabTalk](https://github.com/EklavyPatel/LabTalk)　🧬
 
-<details>
-<summary><strong>🌊 FloatChat — Ocean intelligence</strong></summary>
+I built LabTalk solo for a hackathon and finished in the **top 10**. Patients can check blood counts against their original report, add questions in English or Hinglish, and bring a PDF brief to their doctor.
 
-Natural-language exploration, interactive visualization and research workflows for ocean data.
+[Try a sample report ↗](https://labtalk.pages.dev/) · [See the Telegram walkthrough](https://github.com/EklavyPatel/LabTalk/blob/main/docs/telegram-walkthrough.md)
 
-[Source code](https://github.com/EklavyPatel/floatchat)
+### [CineMaTicS](https://github.com/EklavyPatel/MICROSOFT-TEAM-BLITZ)　🎬
 
-</details>
+Our team took **second place** at the MSTC API hackathon. We built a space where friends can find a film, explore its soundtrack, and challenge each other with trivia.
 
-<details>
-<summary><strong>🧬 LabTalk — Healthcare communication</strong></summary>
-
-Medical report explanations and questions to discuss with a doctor. Top-10 hackathon finalist.
-
-[Source code](https://github.com/EklavyPatel/LabTalk)
-
-</details>
-
-<details>
-<summary><strong>🧩 GPHEM — Exam seating management</strong></summary>
-
-A college exam seating and room allocation system used in real exams.
-
-[Project](https://gphem.onrender.com/)
-
-</details>
-
-<details>
-<summary><strong>🎬 MSTC CineMaTiCs — API hackathon</strong></summary>
-
-Collaborative entertainment discovery and trivia. Our team secured second place.
-
-[Source code](https://github.com/EklavyPatel/MICROSOFT-TEAM-BLITZ)
-
-</details>
-
-## Currently learning
-
-Python · NumPy · pandas · Data structures and algorithms · Machine learning
-
-## GitHub activity
-
-**15 public repositories** — verified from GitHub's public repository search on 19 December 2026.
-
-[View current repositories](https://github.com/EklavyPatel?tab=repositories) · [Explore live account statistics in the neural dashboard](https://eklavypatel.github.io/EklavyPatel/)
+[Watch the walkthrough ↗](https://youtu.be/15S88n0QHyw) · [Open the app](https://microsoft-team-blitz.onrender.com/)
 
 ---
 
-<div align="center">
+**Currently learning**　Python · NumPy · pandas · Algorithms · Machine learning
 
-*Curiosity connects everything.*
-
-</div>
+[Browse all my repositories →](https://github.com/EklavyPatel?tab=repositories)
