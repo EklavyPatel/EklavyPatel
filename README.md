@@ -1,5 +1,37 @@
 ![AURA OS • Eklavy Patel • BS–MS student in Data Science and AI](assets/aura.svg)
 
+<picture>
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 680px)" srcset="assets/shell-mobile-still.svg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/shell-still.svg">
+  <source media="(max-width: 680px)" srcset="assets/shell-mobile.svg">
+  <img src="assets/shell.svg" width="100%" alt="Simulated Bash session checking the AURA image, reading the service log and listing FloatChat, LabTalk and CineMaTicS.">
+</picture>
+
+<details>
+<summary><code>$ man aura</code>　Read the session log</summary>
+
+The terminal plays a simulated Linux session. Expand the commands below to see what each one does.
+
+<details>
+<summary><code>sha256sum -c manifest.sha256</code></summary>
+
+Compares the local image with the checksum in the manifest. A match means the file agrees with that reference.
+
+</details>
+<details>
+<summary><code>journalctl -u aura -n 1 -o cat</code></summary>
+
+Prints the latest message from the fictional AURA service without timestamps or other log metadata.
+
+</details>
+<details>
+<summary><code>ls ~/apps | paste -sd " " -</code></summary>
+
+Joins the names in the app directory into one line. Each project below links to its source code.
+
+</details>
+</details>
+
 ### `~/apps`　Project launcher
 
 [![FloatChat • Explore ocean data • Open repository](assets/launch-0.svg)](https://github.com/EklavyPatel/floatchat)

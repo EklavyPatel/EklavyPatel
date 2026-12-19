@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="554" viewBox="0 0 460 277">
+<style>text{font-family:monospace;white-space:pre}.pause0,.pause1,.pause2{opacity:0}</style><title>AURA OS • simulated terminal • integrity check, service log and project list</title>
+<defs>
+<radialGradient id="mist"><stop stop-color="#65ff49" stop-opacity=".42"/><stop offset="1" stop-color="#20df65" stop-opacity="0"/></radialGradient>
+<linearGradient id="hood" x2="1" y2=".35"><stop stop-color="#afff40"/><stop offset=".08" stop-color="#205443"/><stop offset=".35" stop-color="#10211f"/><stop offset=".7" stop-color="#071210"/><stop offset=".97" stop-color="#347644"/><stop offset="1" stop-color="#dbff75"/></linearGradient>
+<pattern id="crt" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="1" fill="#000" opacity=".32"/></pattern>
+<pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M0 32V0H32" fill="none" stroke="#87ffbd" stroke-opacity=".11"/></pattern>
+</defs>
+
+<rect x="0" y="0" width="800" height="277" fill="#050a0b" />
+<rect x="0" y="0" width="800" height="277" fill="url(#grid)" />
+<rect x="0" y="0" width="460" height="277" fill="#060d0e" />
+<rect x="0" y="0" width="460" height="39" fill="#111e1d" />
+<circle cx="21" cy="20" r="4.4" fill="#baff39"/>
+<circle cx="37" cy="20" r="4.4" fill="#5fffc2"/>
+<circle cx="53" cy="20" r="4.4" fill="#54746a"/>
+<text x="77" y="26" font-size="16" fill="#f4fff5" >eklavy@aura:~</text>
+<text x="442" y="26" font-size="14" fill="#a1b7b2" text-anchor="end">BASH  /  DEMO</text>
+<path d="M0 39H460" stroke="#29433b" stroke-width="1" fill="none" />
+<text x="17" y="70" font-size="20" fill="#baff39" >$</text>
+<text x="43" y="70" font-size="20" fill="#f4fff5" textLength="336" lengthAdjust="spacingAndGlyphs">sha256sum -c manifest.sha256</text>
+<svg x="41" y="51" width="356" height="25"><g class="pause0"><g class="type0">
+<rect x="0" y="0" width="356" height="25" fill="#060d0e" />
+<rect x="2" y="2" width="10" height="19" fill="#baff39" class="cursor"/>
+</g></g></svg>
+<g class="reveal0">
+<text x="17" y="96" font-size="18" fill="#a1b7b2" >↳</text>
+<text x="43" y="96" font-size="19" fill="#5fffc2" >aura.img: OK</text>
+</g>
+<g class="reveal0">
+<text x="17" y="135" font-size="20" fill="#baff39" >$</text>
+<text x="43" y="135" font-size="20" fill="#f4fff5" textLength="360" lengthAdjust="spacingAndGlyphs">journalctl -u aura -n 1 -o cat</text>
+<svg x="41" y="116" width="380" height="25"><g class="pause1"><g class="type1">
+<rect x="0" y="0" width="380" height="25" fill="#060d0e" />
+<rect x="2" y="2" width="10" height="19" fill="#baff39" class="cursor"/>
+</g></g></svg>
+</g>
+<g class="reveal1">
+<text x="17" y="161" font-size="18" fill="#a1b7b2" >↳</text>
+<text x="43" y="161" font-size="19" fill="#5fffc2" >Sandbox ready • read-only</text>
+</g>
+<g class="reveal1">
+<text x="17" y="200" font-size="20" fill="#baff39" >$</text>
+<text x="43" y="200" font-size="20" fill="#f4fff5" textLength="324" lengthAdjust="spacingAndGlyphs">ls ~/apps | paste -sd &quot; &quot; -</text>
+<svg x="41" y="181" width="344" height="25"><g class="pause2"><g class="type2">
+<rect x="0" y="0" width="344" height="25" fill="#060d0e" />
+<rect x="2" y="2" width="10" height="19" fill="#baff39" class="cursor"/>
+</g></g></svg>
+</g>
+<g class="reveal2">
+<text x="17" y="226" font-size="18" fill="#a1b7b2" >↳</text>
+<text x="43" y="226" font-size="19" fill="#baff39" >FloatChat LabTalk CineMaTicS</text>
+</g>
+<g class="reveal2">
+<text x="17" y="261" font-size="20" fill="#baff39" >$</text>
+<rect x="43" y="245" width="10" height="19" fill="#baff39" class="cursor"/>
+</g>
+</svg>
