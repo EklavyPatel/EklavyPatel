@@ -3,9 +3,9 @@
   <img src="assets/aura.svg" width="100%" alt="AURA OS • Eklavy Patel • BS–MS student in Data Science and AI">
 </picture>
 
-**AURA OS**　[Download desktop ↓](https://github.com/EklavyPatel/EklavyPatel/archive/refs/heads/main.zip) · [Setup guide](SETUP.md)
+**[Launch AURA OS ↗](https://eklavypatel.github.io/EklavyPatel/)**　[Download desktop ↓](https://github.com/EklavyPatel/EklavyPatel/archive/refs/heads/main.zip) · [Setup guide](SETUP.md)
 
-Extract the ZIP and open <code>index.html</code>. Try <code>open floatchat</code>, <code>stats</code> or <code>help</code>.
+In the terminal, try <code>open floatchat</code>, <code>stats</code> or <code>help</code>.
 
 <picture>
   <source media="(prefers-reduced-motion: reduce) and (max-width: 680px)" srcset="assets/shell-mobile-still.svg">
