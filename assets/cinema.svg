@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 112" width="1200" height="224"><title>CineMaTicS</title>
+<defs><linearGradient id="cinemasky" x2="0" y2="1"><stop offset="0.00" stop-color="#191436"/><stop offset="0.50" stop-color="#302051"/><stop offset="1.00" stop-color="#57356d"/></linearGradient><radialGradient id="halo"><stop stop-color="#ff9456"/><stop offset="1" stop-color="#ff6478" stop-opacity="0"/></radialGradient><linearGradient id="sun" x2="0" y2="1"><stop stop-color="#fff9b4"/><stop offset="1" stop-color="#ff7568"/></linearGradient></defs>
+<style>text{font-family:Arial,sans-serif;fill:#fff8ed} @keyframes blink{50%{opacity:.22}} @keyframes float{50%{transform:translateY(-4px)}} @keyframes streak{0%{transform:translate(0,0);opacity:0}5%{opacity:1}14%,100%{transform:translate(-85px,42px);opacity:0}} @media(prefers-reduced-motion:no-preference){.b{animation:blink 3s ease-in-out infinite}.f{animation:float 5s ease-in-out infinite}.s{animation:streak 7s linear infinite}}</style>
+<rect x="0" y="0" width="600" height="112" fill="url(#cinemasky)" />
+<g class="b" style="animation-delay:-0.0s">
+<rect x="432" y="81" width="5" height="1" fill="#ffecbb" />
+<rect x="434" y="79" width="1" height="5" fill="#fff" />
+</g>
+<rect x="437" y="23" width="1" height="1" fill="#fe96a7" />
+<rect x="376" y="5" width="1" height="1" fill="#fff2ce" />
+<rect x="340" y="26" width="1" height="1" fill="#fff2ce" />
+<rect x="470" y="8" width="1" height="1" fill="#fe96a7" />
+<rect x="557" y="60" width="1" height="1" fill="#b49ffc" />
+<rect x="474" y="92" width="1" height="1" fill="#b49ffc" />
+<rect x="515" y="93" width="1" height="1" fill="#b49ffc" />
+<rect x="450" y="23" width="1" height="1" fill="#fe96a7" />
+<rect x="549" y="18" width="1" height="1" fill="#b49ffc" />
+<g class="b" style="animation-delay:-1.2s">
+<rect x="496" y="20" width="5" height="1" fill="#ffecbb" />
+<rect x="498" y="18" width="1" height="5" fill="#fff" />
+</g>
+<rect x="414" y="68" width="1" height="1" fill="#b49ffc" />
+<rect x="338" y="84" width="1" height="1" fill="#fff2ce" />
+<rect x="459" y="80" width="1" height="1" fill="#fff2ce" />
+<rect x="329" y="70" width="1" height="1" fill="#b49ffc" />
+<rect x="550" y="32" width="1" height="1" fill="#fff2ce" />
+<rect x="465" y="69" width="1" height="1" fill="#b49ffc" />
+<rect x="578" y="9" width="1" height="1" fill="#fe96a7" />
+<rect x="380" y="69" width="1" height="1" fill="#fff2ce" />
+<rect x="455" y="64" width="1" height="1" fill="#fff2ce" />
+<g class="b" style="animation-delay:-2.4s">
+<rect x="479" y="25" width="5" height="1" fill="#ffecbb" />
+<rect x="481" y="23" width="1" height="5" fill="#fff" />
+</g>
+<rect x="376" y="45" width="1" height="1" fill="#b49ffc" />
+<rect x="579" y="84" width="1" height="1" fill="#b49ffc" />
+<rect x="358" y="84" width="1" height="1" fill="#fff2ce" />
+<rect x="491" y="88" width="1" height="1" fill="#b49ffc" />
+<rect x="373" y="52" width="1" height="1" fill="#b49ffc" />
+<rect x="373" y="52" width="1" height="1" fill="#fe96a7" />
+<rect x="362" y="47" width="1" height="1" fill="#fff2ce" />
+<rect x="418" y="69" width="1" height="1" fill="#fff2ce" />
+<rect x="446" y="3" width="1" height="1" fill="#fe96a7" />
+<g class="b" style="animation-delay:-0.8s">
+<rect x="328" y="71" width="5" height="1" fill="#ffecbb" />
+<rect x="330" y="69" width="1" height="5" fill="#fff" />
+</g>
+<rect x="465" y="74" width="1" height="1" fill="#b49ffc" />
+<rect x="586" y="58" width="1" height="1" fill="#fff2ce" />
+<rect x="599" y="10" width="1" height="1" fill="#fe96a7" />
+<rect x="416" y="92" width="1" height="1" fill="#fe96a7" />
+<rect x="570" y="93" width="1" height="1" fill="#b49ffc" />
+<rect x="384" y="6" width="1" height="1" fill="#b49ffc" />
+<rect x="361" y="88" width="1" height="1" fill="#b49ffc" />
+<rect x="334" y="47" width="1" height="1" fill="#b49ffc" />
+<rect x="463" y="31" width="1" height="1" fill="#fff2ce" />
+<rect x="0" y="0" width="4" height="112" fill="#ffcf75" />
+<text x="24" y="30" font-size="12" style="font-family:monospace;fill:#ffcf75;letter-spacing:1px;font-weight:bold">03  /  SECOND PLACE</text>
+<text x="23" y="66" font-size="32" style="font-weight:700;letter-spacing:-1px">CineMaTicS</text>
+<text x="24" y="91" font-size="15" style="">Movies, soundtracks and trivia</text>
+<rect x="333" y="0" width="7" height="9" fill="#ae84bf" opacity=".45"/>
+<rect x="333" y="14" width="7" height="9" fill="#ae84bf" opacity=".45"/>
+<rect x="333" y="28" width="7" height="9" fill="#ae84bf" opacity=".45"/>
+<rect x="333" y="42" width="7" height="9" fill="#ae84bf" opacity=".45"/>
+<rect x="333" y="56" width="7" height="9" fill="#ae84bf" opacity=".45"/>
+<rect x="333" y="70" width="7" height="9" fill="#ae84bf" opacity=".45"/>
+<rect x="333" y="84" width="7" height="9" fill="#ae84bf" opacity=".45"/>
+<rect x="333" y="98" width="7" height="9" fill="#ae84bf" opacity=".45"/>
+<rect x="566" y="0" width="7" height="9" fill="#ae84bf" opacity=".45"/>
+<rect x="566" y="14" width="7" height="9" fill="#ae84bf" opacity=".45"/>
+<rect x="566" y="28" width="7" height="9" fill="#ae84bf" opacity=".45"/>
+<rect x="566" y="42" width="7" height="9" fill="#ae84bf" opacity=".45"/>
+<rect x="566" y="56" width="7" height="9" fill="#ae84bf" opacity=".45"/>
+<rect x="566" y="70" width="7" height="9" fill="#ae84bf" opacity=".45"/>
+<rect x="566" y="84" width="7" height="9" fill="#ae84bf" opacity=".45"/>
+<rect x="566" y="98" width="7" height="9" fill="#ae84bf" opacity=".45"/>
+<g class="f">
+<rect x="401" y="46" width="113" height="54" fill="#141329" />
+<rect x="401" y="46" width="113" height="13" fill="#ffb654" />
+<g >
+<rect x="401" y="46" width="113" height="13" fill="#ffe2a3" />
+<path d="M408 46h12l-7 13h-12z" fill="#28213e" />
+<path d="M431 46h12l-7 13h-12z" fill="#28213e" />
+<path d="M454 46h12l-7 13h-12z" fill="#28213e" />
+<path d="M477 46h12l-7 13h-12z" fill="#28213e" />
+<path d="M500 46h12l-7 13h-12z" fill="#28213e" />
+</g>
+<g transform="rotate(-12 401 46)">
+<rect x="401" y="32" width="113" height="13" fill="#ffe2a3" />
+<path d="M408 32h12l-7 13h-12z" fill="#28213e" />
+<path d="M431 32h12l-7 13h-12z" fill="#28213e" />
+<path d="M454 32h12l-7 13h-12z" fill="#28213e" />
+<path d="M477 32h12l-7 13h-12z" fill="#28213e" />
+<path d="M500 32h12l-7 13h-12z" fill="#28213e" />
+</g>
+<path d="M449 66L449 93L473 80Z" fill="#ff9966" />
+</g>
+</svg>

@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 112" width="1200" height="224"><title>FloatChat</title>
+<defs><linearGradient id="oceansky" x2="0" y2="1"><stop offset="0.00" stop-color="#07162e"/><stop offset="0.50" stop-color="#103661"/><stop offset="1.00" stop-color="#066685"/></linearGradient><radialGradient id="halo"><stop stop-color="#ff9456"/><stop offset="1" stop-color="#ff6478" stop-opacity="0"/></radialGradient><linearGradient id="sun" x2="0" y2="1"><stop stop-color="#fff9b4"/><stop offset="1" stop-color="#ff7568"/></linearGradient></defs>
+<style>text{font-family:Arial,sans-serif;fill:#fff8ed} @keyframes blink{50%{opacity:.22}} @keyframes float{50%{transform:translateY(-4px)}} @keyframes streak{0%{transform:translate(0,0);opacity:0}5%{opacity:1}14%,100%{transform:translate(-85px,42px);opacity:0}} @media(prefers-reduced-motion:no-preference){.b{animation:blink 3s ease-in-out infinite}.f{animation:float 5s ease-in-out infinite}.s{animation:streak 7s linear infinite}}</style>
+<rect x="0" y="0" width="600" height="112" fill="url(#oceansky)" />
+<g class="b" style="animation-delay:-0.0s">
+<rect x="555" y="9" width="5" height="1" fill="#ffecbb" />
+<rect x="557" y="7" width="1" height="5" fill="#fff" />
+</g>
+<rect x="397" y="78" width="1" height="1" fill="#b49ffc" />
+<rect x="560" y="49" width="1" height="1" fill="#fff2ce" />
+<rect x="578" y="15" width="1" height="1" fill="#fff2ce" />
+<rect x="349" y="81" width="1" height="1" fill="#fe96a7" />
+<rect x="353" y="59" width="1" height="1" fill="#fff2ce" />
+<rect x="376" y="58" width="1" height="1" fill="#fe96a7" />
+<rect x="496" y="4" width="1" height="1" fill="#b49ffc" />
+<rect x="379" y="63" width="1" height="1" fill="#fe96a7" />
+<rect x="456" y="38" width="1" height="1" fill="#b49ffc" />
+<g class="b" style="animation-delay:-1.2s">
+<rect x="565" y="87" width="5" height="1" fill="#ffecbb" />
+<rect x="567" y="85" width="1" height="5" fill="#fff" />
+</g>
+<rect x="428" y="30" width="1" height="1" fill="#fe96a7" />
+<rect x="490" y="57" width="1" height="1" fill="#b49ffc" />
+<rect x="364" y="88" width="1" height="1" fill="#fe96a7" />
+<rect x="359" y="89" width="1" height="1" fill="#fe96a7" />
+<rect x="568" y="32" width="1" height="1" fill="#fe96a7" />
+<rect x="562" y="66" width="1" height="1" fill="#fe96a7" />
+<rect x="329" y="3" width="1" height="1" fill="#fe96a7" />
+<rect x="415" y="19" width="1" height="1" fill="#fff2ce" />
+<rect x="395" y="68" width="1" height="1" fill="#b49ffc" />
+<g class="b" style="animation-delay:-2.4s">
+<rect x="515" y="79" width="5" height="1" fill="#ffecbb" />
+<rect x="517" y="77" width="1" height="5" fill="#fff" />
+</g>
+<rect x="403" y="56" width="1" height="1" fill="#fe96a7" />
+<rect x="482" y="53" width="1" height="1" fill="#b49ffc" />
+<rect x="508" y="20" width="1" height="1" fill="#fff2ce" />
+<rect x="579" y="83" width="1" height="1" fill="#fff2ce" />
+<rect x="359" y="23" width="1" height="1" fill="#fe96a7" />
+<rect x="398" y="81" width="1" height="1" fill="#fff2ce" />
+<rect x="374" y="20" width="1" height="1" fill="#fff2ce" />
+<rect x="563" y="4" width="1" height="1" fill="#fe96a7" />
+<rect x="462" y="47" width="1" height="1" fill="#fe96a7" />
+<g class="b" style="animation-delay:-0.8s">
+<rect x="558" y="13" width="5" height="1" fill="#ffecbb" />
+<rect x="560" y="11" width="1" height="5" fill="#fff" />
+</g>
+<rect x="428" y="56" width="1" height="1" fill="#fff2ce" />
+<rect x="549" y="21" width="1" height="1" fill="#b49ffc" />
+<rect x="478" y="23" width="1" height="1" fill="#fe96a7" />
+<rect x="597" y="7" width="1" height="1" fill="#fff2ce" />
+<rect x="571" y="80" width="1" height="1" fill="#fff2ce" />
+<rect x="338" y="7" width="1" height="1" fill="#fe96a7" />
+<rect x="597" y="51" width="1" height="1" fill="#fff2ce" />
+<rect x="381" y="36" width="1" height="1" fill="#fff2ce" />
+<rect x="376" y="33" width="1" height="1" fill="#fff2ce" />
+<rect x="0" y="0" width="4" height="112" fill="#78f8ec" />
+<text x="24" y="30" font-size="12" style="font-family:monospace;fill:#78f8ec;letter-spacing:1px;font-weight:bold">01  /  OCEAN DATA</text>
+<text x="23" y="66" font-size="32" style="font-weight:700;letter-spacing:-1px">FloatChat</text>
+<text x="24" y="91" font-size="15" style="">Explore the ocean in 3D</text>
+<path d="M420 0h20l-60 112h-54Z" fill="#64ebff" opacity=".08"/>
+<path d="M478 0h20l-60 112h-54Z" fill="#64ebff" opacity=".08"/>
+<path d="M530 0h20l-60 112h-54Z" fill="#64ebff" opacity=".08"/>
+<path d="M302 112H302V69H307V69H312V69H317V67H322V68H327V66H332V64H337V67H342V69H347V72H352V72H357V78H362V81H367V87H372V88H377V92H382V91H387V94H392V93H397V91H402V92H407V92H412V88H417V91H422V90H427V90H432V90H437V95H442V99H447V102H452V107H457V109H462V113H467V116H472V114H477V117H482V114H487V108H492V108H497V102H502V96H507V96H512V92H517V90H522V92H527V93H532V91H537V91H542V92H547V93H552V97H557V93H562V93H567V94H572V89H577V86H582V82H587V76H592V74H597V74V112Z" fill="#195480" />
+<path d="M302 112H302V75H307V75H312V73H317V76H322V75H327V79H332V79H337V81H342V86H347V88H352V91H357V96H362V99H367V103H372V100H377V101H382V101H387V99H392V98H397V100H402V96H407V97H412V99H417V102H422V102H427V106H432V108H437V111H442V117H447V122H452V124H457V123H462V126H467V124H472V125H477V124H482V119H487V116H492V112H497V107H502V109H507V107H512V104H517V108H522V109H527V108H532V110H537V113H542V111H547V109H552V107H557V104H562V103H567V98H572V95H577V90H582V90H587V87H592V84H597V84V112Z" fill="#123258" />
+<path d="M302 112H302V82H307V81H312V87H317V87H322V91H327V92H332V99H337V102H342V103H347V109H352V109H357V110H362V108H367V108H372V110H377V109H382V107H387V108H392V107H397V108H402V107H407V109H412V114H417V117H422V123H427V122H432V129H437V131H442V134H447V134H452V131H457V132H462V132H467V133H472V128H477V128H482V127H487V123H492V120H497V120H502V121H507V121H512V123H517V128H522V126H527V124H532V125H537V126H542V123H547V117H552V114H557V110H562V108H567V104H572V101H577V98H582V101H587V101H592V101H597V98V112Z" fill="#091c39" />
+<g class="f">
+<g transform="translate(420 27) scale(5)">
+<path d="M9 0h1v1h-1zM10 0h1v1h-1zM11 0h1v1h-1zM9 1h1v1h-1zM7 2h1v1h-1zM8 2h1v1h-1zM9 2h1v1h-1zM10 2h1v1h-1zM11 2h1v1h-1zM7 3h1v1h-1zM11 3h1v1h-1zM4 4h1v1h-1zM5 4h1v1h-1zM6 4h1v1h-1zM7 4h1v1h-1zM8 4h1v1h-1zM9 4h1v1h-1zM10 4h1v1h-1zM11 4h1v1h-1zM12 4h1v1h-1zM13 4h1v1h-1zM14 4h1v1h-1zM15 4h1v1h-1zM3 5h1v1h-1zM6 5h1v1h-1zM7 5h1v1h-1zM8 5h1v1h-1zM9 5h1v1h-1zM10 5h1v1h-1zM11 5h1v1h-1zM12 5h1v1h-1zM13 5h1v1h-1zM14 5h1v1h-1zM15 5h1v1h-1zM16 5h1v1h-1zM0 6h1v1h-1zM1 6h1v1h-1zM3 6h1v1h-1zM4 6h1v1h-1zM5 6h1v1h-1zM6 6h1v1h-1zM7 6h1v1h-1zM8 6h1v1h-1zM13 6h1v1h-1zM14 6h1v1h-1zM15 6h1v1h-1zM16 6h1v1h-1zM17 6h1v1h-1zM0 7h1v1h-1zM3 7h1v1h-1zM4 7h1v1h-1zM5 7h1v1h-1zM6 7h1v1h-1zM7 7h1v1h-1zM14 7h1v1h-1zM15 7h1v1h-1zM16 7h1v1h-1zM17 7h1v1h-1zM0 8h1v1h-1zM3 8h1v1h-1zM4 8h1v1h-1zM5 8h1v1h-1zM6 8h1v1h-1zM7 8h1v1h-1zM14 8h1v1h-1zM15 8h1v1h-1zM16 8h1v1h-1zM17 8h1v1h-1zM0 9h1v1h-1zM1 9h1v1h-1zM4 9h1v1h-1zM5 9h1v1h-1zM6 9h1v1h-1zM7 9h1v1h-1zM8 9h1v1h-1zM13 9h1v1h-1zM14 9h1v1h-1zM15 9h1v1h-1zM16 9h1v1h-1z" fill="#ffca50" />
+<path d="M8 3h1v1h-1zM9 3h1v1h-1zM10 3h1v1h-1zM1 7h1v1h-1zM2 7h1v1h-1zM1 8h1v1h-1zM2 8h1v1h-1zM3 9h1v1h-1zM17 9h1v1h-1zM3 10h1v1h-1zM4 10h1v1h-1zM5 10h1v1h-1zM6 10h1v1h-1zM7 10h1v1h-1zM8 10h1v1h-1zM9 10h1v1h-1zM10 10h1v1h-1zM11 10h1v1h-1zM12 10h1v1h-1zM13 10h1v1h-1zM14 10h1v1h-1zM15 10h1v1h-1zM16 10h1v1h-1z" fill="#f98343" />
+<path d="M9 6h1v1h-1zM10 6h1v1h-1zM11 6h1v1h-1zM12 6h1v1h-1zM8 7h1v1h-1zM13 7h1v1h-1zM8 8h1v1h-1zM13 8h1v1h-1zM9 9h1v1h-1zM10 9h1v1h-1zM11 9h1v1h-1zM12 9h1v1h-1zM5 11h1v1h-1zM6 11h1v1h-1zM7 11h1v1h-1zM8 11h1v1h-1zM9 11h1v1h-1zM10 11h1v1h-1zM11 11h1v1h-1zM12 11h1v1h-1zM13 11h1v1h-1zM14 11h1v1h-1z" fill="#10233e" />
+<path d="M9 7h1v1h-1zM12 7h1v1h-1zM9 8h1v1h-1zM10 8h1v1h-1zM11 8h1v1h-1zM12 8h1v1h-1z" fill="#5cd2e7" />
+<path d="M4 5h1v1h-1zM5 5h1v1h-1zM10 7h1v1h-1zM11 7h1v1h-1z" fill="#fffcdc" />
+</g>
+<path d="M510 62L600 39V85Z" fill="#fffeb0" opacity=".19"/>
+</g>
+<g transform="translate(390 45) scale(2)">
+<path d="M2 0h1v1h-1zM3 0h1v1h-1zM6 0h1v1h-1zM1 1h1v1h-1zM2 1h1v1h-1zM3 1h1v1h-1zM4 1h1v1h-1zM5 1h1v1h-1zM2 2h1v1h-1zM3 2h1v1h-1zM6 2h1v1h-1z" fill="#7bf6ee" />
+</g>
+<g transform="translate(551 23) scale(2)">
+<path d="M2 0h1v1h-1zM3 0h1v1h-1zM6 0h1v1h-1zM1 1h1v1h-1zM2 1h1v1h-1zM3 1h1v1h-1zM4 1h1v1h-1zM5 1h1v1h-1zM2 2h1v1h-1zM3 2h1v1h-1zM6 2h1v1h-1z" fill="#7bf6ee" />
+</g>
+<g transform="translate(535 87) scale(2)">
+<path d="M2 0h1v1h-1zM3 0h1v1h-1zM6 0h1v1h-1zM1 1h1v1h-1zM2 1h1v1h-1zM3 1h1v1h-1zM4 1h1v1h-1zM5 1h1v1h-1zM2 2h1v1h-1zM3 2h1v1h-1zM6 2h1v1h-1z" fill="#7bf6ee" />
+</g>
+</svg>
