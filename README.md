@@ -1,4 +1,7 @@
-![AURA OS • Eklavy Patel • BS–MS student in Data Science and AI](assets/aura.svg)
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/aura-still.svg">
+  <img src="assets/aura.svg" width="100%" alt="AURA OS • Eklavy Patel • BS–MS student in Data Science and AI">
+</picture>
 
 <picture>
   <source media="(prefers-reduced-motion: reduce) and (max-width: 680px)" srcset="assets/shell-mobile-still.svg">
